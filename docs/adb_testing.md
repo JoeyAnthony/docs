@@ -54,7 +54,7 @@ This can be done with ADB with the following steps.
 ## Build executable for Android
 
 ## Copy the executable to the phone
-Copy the executable to a folder like `data/local/myprog`
+Copy the executable to a folder like `data/local/tmp`
 
 
 ### Copy exe to the phone
